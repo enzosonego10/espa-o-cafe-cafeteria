@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Keep the one-page café website at `/`; use semantic design tokens in `src/styles.css` and browser-safe business helpers in `src/lib/cafe.ts` so the visual page and standalone HTML share the same rules.
