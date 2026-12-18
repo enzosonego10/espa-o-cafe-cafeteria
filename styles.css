@@ -24,3 +24,12 @@
 .visit-card-actions>a:not(.button){border-bottom:1px solid var(--border);padding-bottom:3px}
 .visit-card-actions>a:not(.button):hover{color:var(--accent)}
 @media(max-width:700px){.visit-script{max-width:260px;text-align:left}.visit-card{padding:20px}.visit-card h3{font-size:24px}.visit-card-actions{align-items:flex-start;flex-direction:column;gap:14px}.visit-card-actions .button{width:100%}}
+
+/* No celular, o hero mantém a fotografia na lateral direita, como no desktop. */
+@media(max-width:700px){
+  .hero{min-height:725px;padding-bottom:0}
+  .hero-visual{inset:0 0 0 46%;top:0}
+  .hero-visual>img{object-position:58% center}
+  .hero-visual:after{background:linear-gradient(90deg,var(--background) 0%,color-mix(in oklch,var(--background) 82%,transparent) 28%,color-mix(in oklch,var(--background) 24%,transparent) 60%,transparent 100%)}
+  .hero-content{position:relative;z-index:1;padding-bottom:24px}
+}
