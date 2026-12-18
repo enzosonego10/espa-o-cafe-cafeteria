@@ -1,24 +1,20 @@
-# Espaço Cafe Cafeteria
+# Espaço Café Cafeteria
 
-Implement exactly the screenshot and nothing else
+Versão estática do site do Espaço Café, convertida para funcionar diretamente no GitHub Pages.
 
-This project was built with [Lovable](https://lovable.dev).
+## Arquivos publicados
 
-## Build with Lovable
+- `index.html`: marcação da página e dados estruturados;
+- `styles.css`: identidade visual, responsividade e animações;
+- `script.js`: menu mobile, horário de funcionamento, letreiro, detalhes do cardápio, copiar endereço/telefone e rotas;
+- `assets/`: imagens locais fornecidas para o site.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/76398fc2-29ac-4840-9173-b5e6116b3c51).
+## Executar localmente
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```bash
+python3 -m http.server 4173
 ```
+
+Abra `http://127.0.0.1:4173/` no navegador.
+
+O site não depende do runtime do Lovable para carregar imagens: os arquivos são relativos e estão dentro de `assets/`.
