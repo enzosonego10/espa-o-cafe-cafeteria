@@ -1,5 +1,6 @@
 const ADDRESS='Av. Dr. Cyro de Mello Camarinha, 437, Centro, Santa Cruz do Rio Pardo – SP, CEP 18900-073';
 const PHONE='(14) 3373-2804';
+const WHATSAPP='5514998180995';
 const MAPS='https://www.google.com/maps/?cid=10587424908340891743';
 const categories=[
   {title:'Cafés',label:'UMA PAUSA QUENTINHA',text:'Seu café, no seu tempo. Uma pausa que faz bem.',image:'assets/cafe.jpg',alt:'Bebida de café com chantilly servida no Espaço Café'},
@@ -8,9 +9,9 @@ const categories=[
   {title:'Bolos e doces',label:'UM FINAL MAIS DOCE',text:'Porque sempre cabe um pouco de doçura.',image:'assets/bolos.jpg',alt:'Imagem ilustrativa de uma fatia de bolo de chocolate',illustrative:true}
 ];
 const menuGrid=document.querySelector('#menu-grid');
-menuGrid.innerHTML=categories.map((item,index)=>`<article class="menu-card"><img src="${item.image}" alt="${item.alt}" loading="lazy">${item.illustrative?'<span class="illustrative">Imagem ilustrativa</span>':''}<div class="card-content"><p class="eyebrow">${item.label}</p><h3>${item.title}</h3><p>${item.text}</p><div class="card-bottom"><span>Consulte no balcão</span><button class="round category-open" data-index="${index}" aria-label="Conhecer ${item.title}"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg></button></div></div></article>`).join('');
+menuGrid.innerHTML=categories.map((item,index)=>`<article class="menu-card"><img src="${item.image}" alt="${item.alt}" loading="lazy">${item.illustrative?'<span class="illustrative">Imagem ilustrativa</span>':''}<div class="card-content"><p class="eyebrow">${item.label}</p><h3>${item.title}</h3><p>${item.text}</p><div class="card-bottom"><a class="menu-whatsapp" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Olá, Espaço Café! Gostaria de consultar ${item.title}.`)}" target="_blank" rel="noopener noreferrer">WhatsApp</a><button class="round category-open" data-index="${index}" aria-label="Conhecer ${item.title}"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg></button></div></div></article>`).join('');
 const dialog=document.querySelector('#category-dialog');
-document.querySelectorAll('.category-open').forEach(button=>button.addEventListener('click',()=>{const item=categories[button.dataset.index];document.querySelector('#dialog-image').src=item.image;document.querySelector('#dialog-image').alt=item.alt;document.querySelector('#dialog-label').textContent=item.label;document.querySelector('#dialog-title').textContent=item.title;document.querySelector('#dialog-text').textContent=item.text;dialog.showModal();}));
+document.querySelectorAll('.category-open').forEach(button=>button.addEventListener('click',()=>{const item=categories[button.dataset.index];document.querySelector('#dialog-image').src=item.image;document.querySelector('#dialog-image').alt=item.alt;document.querySelector('#dialog-label').textContent=item.label;document.querySelector('#dialog-title').textContent=item.title;document.querySelector('#dialog-text').textContent=item.text;document.querySelector('.dialog-content .whatsapp-button').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Olá, Espaço Café! Gostaria de consultar ${item.title}.`)}`;dialog.showModal();}));
 document.querySelector('#dialog-close').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
 const mobileToggle=document.querySelector('.mobile-toggle');
