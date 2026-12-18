@@ -40,6 +40,15 @@
 .whatsapp-button{background:#218c4b;color:#fff;border-color:#218c4b}
 .whatsapp-button:hover{background:#176b38;color:#fff}
 .dialog-content>.whatsapp-button{margin-top:10px}
+.section-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.section-actions .button{font-size:9px;padding:11px 14px}
+.whatsapp-icon{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
+.whatsapp-contact{display:flex;align-items:center;gap:7px;margin-top:7px;color:#218c4b;font-size:12px;font-weight:500}
+.whatsapp-contact:hover{color:#176b38}
+.contact-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.map-place{top:15px;bottom:auto;left:15px;right:auto;width:max-content;max-width:calc(100% - 30px);padding:9px 11px}
+.map-place>span:last-child{margin-left:8px}
+@media(max-width:700px){.section-actions{justify-content:flex-start;align-items:stretch;flex-direction:column;gap:8px}.section-actions .button{width:100%;max-width:245px}.whatsapp-contact{font-size:11px}.contact-actions{align-items:stretch;flex-direction:column}.contact-actions .button{width:100%}.map-place{left:10px;top:10px;max-width:calc(100% - 20px)}}
 .round .icon-svg{width:17px;height:17px}
 .amenity-icon,.contact-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 30px;color:var(--accent)}
 .amenity-icon .icon-svg,.contact-icon .icon-svg{width:27px;height:27px;stroke-width:1.35}
