@@ -37,15 +37,15 @@
 .icon-svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .menu-whatsapp{font-size:9px;color:var(--primary-foreground);border-bottom:1px solid color-mix(in oklch,var(--primary-foreground) 55%,transparent);padding-bottom:3px;transition:color .2s,border-color .2s}
 .menu-whatsapp:hover{color:var(--accent);border-color:var(--accent)}
-.whatsapp-button{background:var(--accent);color:var(--primary-foreground);border-color:var(--accent)}
-.whatsapp-button:hover{background:var(--primary);color:var(--primary-foreground)}
+.whatsapp-button{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}
+.whatsapp-button:hover{background:var(--accent);color:var(--primary-foreground);border-color:var(--accent)}
 .dialog-content>.whatsapp-button{margin-top:10px}
 .section-actions{display:grid;grid-template-columns:repeat(2,max-content);align-items:stretch;justify-content:end;gap:10px}
 .section-actions .button{font-size:9px;padding:11px 14px;height:100%;min-height:38px}
 .whatsapp-icon{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
-.whatsapp-contact{display:flex;align-items:center;gap:7px;margin-top:7px;color:var(--accent);font-size:12px;font-weight:500}
+.whatsapp-contact{display:flex;align-items:center;gap:7px;margin-top:7px;color:var(--foreground);font-size:12px;font-weight:500}
 .whatsapp-contact .whatsapp-icon{width:14px;height:14px;flex:0 0 14px;stroke-width:1.6}
-.whatsapp-contact:hover{color:var(--primary)}
+.whatsapp-contact:hover{color:var(--accent)}
 .contact-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .map-place{position:static;width:100%;max-width:none;border-radius:0;box-shadow:none;border-top:1px solid var(--border);padding:12px 14px}
 .map-place>span:last-child{margin-left:8px}
