@@ -49,8 +49,8 @@
 .contact-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .map-place{position:static;width:100%;max-width:none;border-radius:0;box-shadow:none;border-top:1px solid var(--border);padding:12px 14px}
 .map-place>span:last-child{margin-left:8px}
-.footer-whatsapp{display:block!important;margin-top:7px!important;font-size:12px!important;color:#8ee8a8}
-.footer-whatsapp:hover{color:#fff}
+.footer-whatsapp{display:block!important;margin-top:7px!important;font-size:12px!important;color:var(--primary-foreground)!important}
+.footer-whatsapp:hover{color:#fff!important}
 @media(max-width:1050px){.section-actions{grid-template-columns:1fr;justify-content:stretch}.section-actions .button{width:100%}}
 @media(max-width:700px){.section-actions{justify-content:flex-start;align-items:stretch;gap:8px}.section-actions .button{width:100%;max-width:245px}.whatsapp-contact{font-size:11px}.contact-actions{align-items:stretch;flex-direction:column}.contact-actions .button{width:100%}}
 .round .icon-svg{width:17px;height:17px}

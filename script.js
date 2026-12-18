@@ -2,6 +2,7 @@ const ADDRESS='Av. Dr. Cyro de Mello Camarinha, 437, Centro, Santa Cruz do Rio P
 const PHONE='(14) 3373-2804';
 const WHATSAPP='5514998180995';
 const whatsappMessage='Olá, Espaço Café! Gostaria de falar com a cafeteria.';
+document.querySelectorAll('.whatsapp-icon').forEach(icon=>{icon.innerHTML='<circle cx="12" cy="12" r="9"></circle><path d="M8.7 8.4c.2-.3.5-.4.8-.2l1.2.7c.3.2.4.5.2.8l-.5.8c.6 1.2 1.5 2.1 2.7 2.7l.8-.5c.3-.2.6-.1.8.2l.7 1.2c.2.3.1.6-.2.8-.5.4-1.1.6-1.7.5-2.2-.4-4.2-1.8-5.5-3.7-.8-1.2-1-2.4-.5-3.3.3-.2.7-.4 1.2-.5Z"></path>';});
 const MAPS='https://www.google.com/maps/?cid=10587424908340891743';
 const categories=[
   {title:'Cafés',label:'UMA PAUSA QUENTINHA',text:'Seu café, no seu tempo. Uma pausa que faz bem.',image:'assets/cafe.jpg',alt:'Bebida de café com chantilly servida no Espaço Café'},
